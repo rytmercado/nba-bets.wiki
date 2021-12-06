@@ -42,14 +42,14 @@ Tuesday (Dec 7)
 
 Wednesday (Dec 8)
 * Test betting logic - Ry and Owen
-* Betting game history 
+* Betting game history - Wes and Tyler
 
 Thursday (Dec 9)
-* Comments
-* Backend and Fronend
+* Comments backend - Wes
+* Backend and Fronend - Rest of team
 
 Friday (Dec 10)
-* Newsfeed
+* Newsfeed -all
 
 Saturday (Dec 11)
 * Finish Production README.md
