@@ -1,4 +1,8 @@
-# Final Proposal Draft
+# NBA Bets
+
+## Background and Overview
+
+(insert short description)
 
 ## Functionality and MVP
 1. User Authentication / Demo User
@@ -21,6 +25,8 @@
 6. Trash talk comment thread
 
 ## Technologies and Technical Challenges
+* One technical challenge we thought of was our project is how we are going to make requests to our backend to get the API data. How often we want to do that because we are dealing with live data. There is going to be challenges when it comes to how often we want to refresh data and what that looks like to update state. Latency we get there is how we decide users from making a bet or taking out a bet.
+* For our bets currency, we would want it to be in different states. Resolved, unresolved. Needing to manage state of our currency and bets.
 
 ## Group Members and Work Breakdown
 
@@ -46,7 +52,5 @@ Friday (Dec 10)
 * Newsfeed
 
 Saturday (Dec 11)
-*
-
-Sunday (Dec 12)
 * Finish Production README.md
+
