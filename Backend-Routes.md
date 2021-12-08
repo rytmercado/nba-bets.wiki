@@ -14,3 +14,4 @@
 * * ```Amount: Number```
 * * ```User: ObjectId```
 * * ```Game: ObjectId```
+* * ```User: ObjectId```
