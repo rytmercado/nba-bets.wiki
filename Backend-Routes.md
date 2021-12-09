@@ -18,7 +18,7 @@
   * ```UserId: ObjectId```
   * ```Game: ObjectId```
 
-*```GET /index```
-  *```UserId: ObjectId```
+* ```GET /index```
+  * ```UserId: ObjectId```
  
 
