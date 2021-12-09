@@ -6,12 +6,19 @@
 
 * ```POST /login```
 * ```POST /register```
+* ```POST /add```
+  *```Amount: Number```
+  *```UserId: ObjectId```
 
 ## Bets 
 
-* ```POST /bet```
-* * ```Selection: Boolean (true for home, false for away)```
-* * ```Amount: Number```
-* * ```User: ObjectId```
-* * ```Game: ObjectId```
-* * ```User: ObjectId```
+* ```POST /create```
+  * ```Selection: Boolean (in the form of a string lol)```
+  * ```Amount: Number```
+  * ```UserId: ObjectId```
+  * ```Game: ObjectId```
+
+*```GET /index```
+  *```UserId: ObjectId```
+ 
+
