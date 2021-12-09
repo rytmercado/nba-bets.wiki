@@ -9,6 +9,9 @@
 * ```POST /add```
   * ```Amount: Number```
   * ```UserId: ObjectId```
+* ```GET /handshake```
+ * ```userId```
+ * ```amount```
 
 ## Bets 
 
