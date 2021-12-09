@@ -7,8 +7,8 @@
 * ```POST /login```
 * ```POST /register```
 * ```POST /add```
-  *```Amount: Number```
-  *```UserId: ObjectId```
+  * ```Amount: Number```
+  * ```UserId: ObjectId```
 
 ## Bets 
 
