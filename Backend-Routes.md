@@ -10,8 +10,8 @@
   * ```Amount: Number```
   * ```UserId: ObjectId```
 * ```GET /handshake```
- * ```userId```
- * ```amount```
+  * ```userId```
+  * ```amount```
 
 ## Bets 
 
